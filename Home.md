@@ -298,6 +298,17 @@ Example
 ![image](https://github.com/user-attachments/assets/1e802eee-d93d-4a68-b682-19514c46be56)
 <details><summary>Code</summary>
 
+<details><summary>level 1</summary>
+```javascript
+{
+  "name": "",
+
+  }
+}
+```
+
+</details>
+
 ```javascript
 {
   "name": "",
