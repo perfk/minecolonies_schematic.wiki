@@ -149,7 +149,8 @@ Example
     "minecraft:Reference{ResourceKey[minecraft:item / minecraft:dirt]\u003dminecraft:dirt}": 1591,
     "minecraft:Reference{ResourceKey[minecraft:item / minecraft:chest]\u003dminecraft:chest}": 2
   }
-}```
+}
+```
 
 </details>
 
