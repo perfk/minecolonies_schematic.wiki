@@ -158,6 +158,9 @@ Example
   }
 }
 ```
+
+</details>
+
 </details>
 
 ## Builders hut lvl 2
@@ -318,6 +321,7 @@ Example
   }
 }
 ```
+
 </details>
 
 <details><summary>level 2</summary>
@@ -339,6 +343,7 @@ Example
   }
 }
 ```
+
 </details>
 
 <details><summary>level 3</summary>
@@ -359,6 +364,7 @@ Example
   }
 }
 ```
+
 </details>
 
 <details><summary>level 4</summary>
@@ -378,6 +384,7 @@ Example
   }
 }
 ```
+
 </details>
 
 <details><summary>level 5</summary>
@@ -401,6 +408,7 @@ Example
   }
 }
 ```
+
 </details>
 
 </details>
