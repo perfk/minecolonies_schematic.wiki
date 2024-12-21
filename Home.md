@@ -302,6 +302,7 @@ Example
 <details><summary>Code</summary>
 
 <details><summary>level 1</summary>
+
 ```javascript
 {
   "name": "",
@@ -325,6 +326,7 @@ Example
 </details>
 
 <details><summary>level 2</summary>
+
 ```javascript
 {
   "name": "",
@@ -347,6 +349,7 @@ Example
 </details>
 
 <details><summary>level 3</summary>
+
 ```javascript
 {
   "name": "",
