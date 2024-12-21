@@ -122,6 +122,7 @@ Example
 ## Town Hall
 ![image](https://github.com/user-attachments/assets/2d3eee77-55b3-42e2-a534-9d18e1932ca9)
 
+<details><summary>Code</summary>
 
 ```javascript
 {
@@ -151,6 +152,6 @@ Example
   }
 }
 ```
-
+</details>
 
 
