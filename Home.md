@@ -4,7 +4,8 @@ Example
 ## Building
 ![image](https://github.com/user-attachments/assets/c6ffec61-1ba3-4a30-8e72-66dbafb14386)
 <details><summary>Code</summary>
-``</details>
+``
+</details>
 
 
 # Avenue
@@ -21,7 +22,8 @@ Example
     "minecolonies:Reference{ResourceKey[minecraft:item / minecolonies:decorationcontroller]\u003dminecolonies:decorationcontroller}": 1,
     "minecraft:Reference{ResourceKey[minecraft:item / minecraft:dirt]\u003dminecraft:dirt}": 1
   }
-}`</details>
+}`
+</details>
 
 ## Building
 ![image](https://github.com/user-attachments/assets/c6ffec61-1ba3-4a30-8e72-66dbafb14386)
