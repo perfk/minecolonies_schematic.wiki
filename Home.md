@@ -416,3 +416,42 @@ Example
 </details>
 
 </details>
+
+
+
+
+
+
+
+# applied energistics 2
+## Controller
+![image](https://github.com/user-attachments/assets/9c68a613-9955-43f1-8e7c-9cd28ca960db)
+<details><summary>Code</summary>
+
+```javascript
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"block\"}},{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"column_x\"}},{Name:\"minecraft:air\"},{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"column_y\"}},{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"column_z\"}}],endpos:{X:0,Y:6,Z:0},startpos:{X:-6,Y:0,Z:-6},statelist:[I;0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,3,2,3,2,3,2,3,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,4,2,2,2,4,2,4,2,4,2,4,2,4,2,4,2,2,2,4,2,2,2,2,2,2,2,2,2,4,2,2,2,4,2,4,2,4,2,4,2,4,2,4,2,2,2,4,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,3,2,3,2,3,2,3,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0]}",
+  "requiredItems": {
+    "ae2:Reference{ResourceKey[minecraft:item / ae2:controller]\u003dae2:controller}": 208
+  }
+}
+```
+
+</details>
+
+## Controller
+![image](https://github.com/user-attachments/assets/9c68a613-9955-43f1-8e7c-9cd28ca960db)
+<details><summary>Code</summary>
+
+```javascript
+{
+  "name": "",
+  "statePosArrayList": "{blockstatemap:[{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"block\"}},{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"column_x\"}},{Name:\"minecraft:air\"},{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"column_y\"}},{Name:\"ae2:controller\",Properties:{state:\"offline\",type:\"column_z\"}}],endpos:{X:0,Y:6,Z:0},startpos:{X:-6,Y:0,Z:-6},statelist:[I;0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,3,2,3,2,3,2,3,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,4,2,2,2,4,2,4,2,4,2,4,2,4,2,4,2,2,2,4,2,2,2,2,2,2,2,2,2,4,2,2,2,4,2,4,2,4,2,4,2,4,2,4,2,2,2,4,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,3,2,3,2,3,2,3,4,2,4,1,4,2,4,2,2,2,2,2,2,2,4,2,4,1,4,2,4,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0,2,3,2,2,2,3,2,0,1,0,2,0,1,0,3,2,3,1,3,2,3,0,1,0,2,0,1,0]}",
+  "requiredItems": {
+    "ae2:Reference{ResourceKey[minecraft:item / ae2:controller]\u003dae2:controller}": 208
+  }
+}
+```
+
+</details>
